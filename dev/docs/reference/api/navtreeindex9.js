@@ -1,5 +1,7 @@
 var NAVTREEINDEX9 =
 {
+"struct__grn__tokenizer__token.html#a11b1fa51dccb76f6a368d27aeafcdc94":[4,0,22,0],
+"struct__grn__tokenizer__token.html#a669ed19d9d00c1e4373a6c32573a7c6c":[4,0,22,1],
 "struct__grn__window__definition.html":[4,0,23],
 "struct__grn__window__definition.html#a08b2cc8ad9d637c61ac75ba887bdb6ba":[4,0,23,0],
 "struct__grn__window__definition.html#a9b71e87f7ff55b4640ca42b6a20264f3":[4,0,23,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX9 =
 "time_8h.html#ac46c360ca67b13512797c79dfc70ddcc":[5,0,1,0,60,1],
 "time_8h.html#ac5603502b73d2a168f7ea1a0e239a1e6":[5,0,1,0,60,5],
 "time_8h.html#ad8cb5fba772c610d35cd28d5202bd79b":[5,0,1,0,60,17],
-"time_8h.html#ad9c67b499be30b059d58c5f62e2e7e18":[5,0,1,0,60,15],
-"time_8h.html#af10395c547074ba8d03a3f4a0376670a":[5,0,1,0,60,22],
-"time_8h.html#af5493ed57bd610edfad3c80582e267d0":[5,0,1,0,60,12]
+"time_8h.html#ad9c67b499be30b059d58c5f62e2e7e18":[5,0,1,0,60,15]
 };

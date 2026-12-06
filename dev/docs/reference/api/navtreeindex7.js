@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"output_8h.html#af3e237c334fcfd4566d92773d973f672":[5,0,1,0,40,51],
+"output_8h.html#afbdf618cc82326f57969302c69162c44":[5,0,1,0,40,29],
 "output_8h_source.html":[5,0,1,0,40],
 "output__columns_8h.html":[5,0,1,0,41],
 "output__columns_8h.html#a93b8a7dc1ee773419566adb492a52f33":[5,0,1,0,41,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "result__set_8h_source.html":[5,0,1,0,51],
 "scorer_8h.html":[5,0,1,0,52],
 "scorer_8h.html#a218cbe849d87443060a79afc70804924":[5,0,1,0,52,11],
-"scorer_8h.html#a22da7137cd7698ad6312b74991ab414c":[5,0,1,0,52,15],
-"scorer_8h.html#a348fac83e6d99a1e7d6d6dc11348d276":[5,0,1,0,52,8],
-"scorer_8h.html#a3629a577178e47038f813cc56bb38b3b":[5,0,1,0,52,7]
+"scorer_8h.html#a22da7137cd7698ad6312b74991ab414c":[5,0,1,0,52,15]
 };

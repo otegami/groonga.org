@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"scorer_8h.html#a348fac83e6d99a1e7d6d6dc11348d276":[5,0,1,0,52,8],
+"scorer_8h.html#a3629a577178e47038f813cc56bb38b3b":[5,0,1,0,52,7],
 "scorer_8h.html#a433c0f640ff4d71480959ddf6cf6c8ac":[5,0,1,0,52,10],
 "scorer_8h.html#a4cb578aa0899bbd5c5d825e21b9f323b":[5,0,1,0,52,13],
 "scorer_8h.html#a641ac657e3dd39ebc0abc4c9496d6974":[5,0,1,0,52,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "struct__grn__tokenizer__query__deprecated.html#a7404debff4098f84764f0353699e23ab":[4,0,21,4],
 "struct__grn__tokenizer__query__deprecated.html#a9c7609c69e425886547b728690bf84e5":[4,0,21,5],
 "struct__grn__tokenizer__query__deprecated.html#ad135c0ad2576d58313e4a064b4219841":[4,0,21,3],
-"struct__grn__tokenizer__token.html":[4,0,22],
-"struct__grn__tokenizer__token.html#a11b1fa51dccb76f6a368d27aeafcdc94":[4,0,22,0],
-"struct__grn__tokenizer__token.html#a669ed19d9d00c1e4373a6c32573a7c6c":[4,0,22,1]
+"struct__grn__tokenizer__token.html":[4,0,22]
 };
